@@ -1,3 +1,5 @@
+<img src=".github/astifo/banner.svg" alt="Wargame Nexus · Astifo" width="100%">
+
 # Welcome to the Wargame Nexus
 
 This is an organized, PR-able list of wargame sites.
@@ -342,3 +344,7 @@ They are:
 -  [https://csea-iitb.github.io/IITBreachers-wiki/2020/08/01/Hacking-Sites.html](https://csea-iitb.github.io/IITBreachers-wiki/2020/08/01/Hacking-Sites.html)
 -  [https://breakpoint.games/ctf](https://breakpoint.games/ctf)
 - A massive resource list sent to me by the awesome [solcoteh](https://github.com/solcoteh)
+
+---
+
+<p align="center"><a href="https://github.com/astifo"><img src=".github/astifo/signoff.svg" width="300" alt="Made with 🤍 by Astifo"></a></p>
